@@ -39,8 +39,8 @@
     }
 
     const CONFIG = {
-        PUBLIC_KEY: 'pk_8d65-e5bc72-eef-0879a',
-        TID: 'TMN009731',
+        PUBLIC_KEY: 'pk_ace0-ace02e-ace-ace02',
+        TID: 'TMN025951',
         VERIFY_API: '/api/verify',
         HOSTED_DOMAIN: hostedDomain,
         PATHS: {
@@ -166,7 +166,7 @@
             const checkInterval = setInterval(() => {
                 // 결제수단 섹션 찾기 (헤더 텍스트로 찾음)
                 const headers = Array.from(document.querySelectorAll('header, h2, h3, .title, .css-17g8nhj')); // .css-17g8nhj 추가
-                const paymentHeader = headers.find(h => h.innerText.includes('결제수단'));
+                const paymentHeader = headers.find(h => h.innerText.replace(/\s/g, '').includes('결제수단'));
 
                 if (!paymentHeader) return;
 

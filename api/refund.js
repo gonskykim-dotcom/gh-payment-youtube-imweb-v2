@@ -26,7 +26,7 @@ module.exports = async (req, res) => {
 
     try {
         let PAY_KEY = process.env.FINTREE_PAY_KEY;
-        const TMN_ID = 'TMN009963'; // 가입 시 부여받은 가맹점 번호
+        const TMN_ID = 'TMN025951'; // 가입 시 부여받은 가맹점 번호
 
         if (!PAY_KEY) {
             console.error("FINTREE_PAY_KEY is not defined.");

@@ -9,8 +9,8 @@
 
     // --- Configurations ---
     const CONFIG = {
-        PUBLIC_KEY: 'pk_8d65-e5bc72-eef-0879a',
-        TID: 'TMN009731',
+        PUBLIC_KEY: 'pk_ace0-ace02e-ace-ace02',
+        TID: 'TMN025951',
         VERIFY_API: '/api/verify', // Vercel API Route
         PATHS: {
             INFO: '/shop_payment',
